@@ -39,7 +39,7 @@ jobs:
 
       - name: Run trusted Alchemy deployment
         if: steps.credentials.outputs.available == 'true'
-        uses: mynameistito/alchemy-deploy@0d30ab923a9ffbfaef905d127e015239cc3fdfeb # v4.0.3
+        uses: mynameistito/alchemy-deploy@19575cc52a1f1a3e164a5848eb859002b7e83e1e # v4.0.4
         with:
           worker-name: agent-directory
           deploy-command: bunx --no-install alchemy deploy --stage "$STAGE" --yes
@@ -79,7 +79,7 @@ jobs:
 
       - name: Reconcile closed pull request previews
         if: steps.credentials.outputs.available == 'true'
-        uses: mynameistito/alchemy-deploy@0d30ab923a9ffbfaef905d127e015239cc3fdfeb # v4.0.3
+        uses: mynameistito/alchemy-deploy@19575cc52a1f1a3e164a5848eb859002b7e83e1e # v4.0.4
         with:
           worker-name: agent-directory
           deploy-command: bunx --no-install alchemy deploy --stage "$STAGE" --yes
