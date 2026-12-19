@@ -70,7 +70,7 @@ All three records are ServiceMode SVCB pointers to the central directory and are
 
 ## Development
 
-Requires Bun 1.4.2. GitHub CI runs on `ubuntu-24.04`. The project has no Node.js runtime dependency: Bun is used for development, tests, builds, and deployment. GitHub JavaScript Actions run on Node.js 24; Cloudflare's `nodejs_compat` is a Worker API compatibility flag, not a Node version pin.
+Requires Bun 1.5.0. GitHub CI runs on `ubuntu-24.04`. The project has no Node.js runtime dependency: Bun is used for development, tests, builds, and deployment. GitHub JavaScript Actions run on Node.js 24; Cloudflare's `nodejs_compat` is a Worker API compatibility flag, not a Node version pin.
 
 ```sh
 bun install
@@ -92,7 +92,7 @@ Preview stages omit the production custom domain. The production stage binds `ag
 
 ## GitHub deployment
 
-`.github/workflows/deploy.yml` uses [`mynameistito/alchemy-deploy`](https://github.com/mynameistito/alchemy-deploy), pinned to the immutable v4.0.3 commit, which uses Alchemy beta.88 for previews and cleanup. The `CI` workflow builds and uploads a credential-free Worker artifact; production deploy and PR previews are performed by the trusted reusable action.
+`.github/workflows/deploy.yml` uses [`mynameistito/alchemy-deploy`](https://github.com/mynameistito/alchemy-deploy), pinned to the immutable v4.0.4 commit, which uses Alchemy beta.88 for previews and cleanup. The `CI` workflow builds and uploads a credential-free Worker artifact; production deploy and PR previews are performed by the trusted reusable action.
 
 Configure this repository variable and secret before deployment:
 
